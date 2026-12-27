@@ -1,0 +1,22 @@
+# Created by venv; see https://docs.python.org/3/library/venv.html
+
+# Ambientes virtuais e cache do Python
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Editores
+.vscode/*
+!.vscode/settings.json
+
+# Dados brutos e intermediarios (ajuste se quiser versionar amostras pequenas)
+dados_brutos.CSV
+dados_limpos.csv
+data/raw/
+
+# Arquivos temporarios / sistemas
+Thumbs.db
+desktop.ini
